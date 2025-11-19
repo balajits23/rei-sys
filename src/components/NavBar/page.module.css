@@ -1,0 +1,25 @@
+.navBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 2rem auto;
+    width: 90%;
+    border-bottom: 1px solid var(--gold-100);
+    /* position: absolute;
+    top: 0;
+    left: 5%;
+    z-index: 10; */
+}
+
+.tablist {
+    display: flex;
+    gap: 20px;
+}
+
+.tablist li {
+    list-style: none;
+}
+
+.tablist li a {
+    font-size: 1.3rem;
+}
